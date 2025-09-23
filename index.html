@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dharwin V — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="avatar" id="avatarPreview">
+        <img src="..\Portfolio\Profile.jpeg" alt="Profile Image">
+      </div>
+      <div>
+        <h1 id="name">DHARWIN V</h1>
+        <p id="role">Web Developer • JavaScript • React</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <label class="color-ctl">
+        Theme:
+        <input id="colorPicker" type="color" value="#ff6b6b" />
+      </label>
+      <button id="cycleBtn" title="Cycle gradient">Cycle Gradient</button>
+      <a class="btn" href="https://drive.google.com/file/d/1Y8Q9jBWuk94SH13OIJW8E7r5LQjHr3cl/view?usp=drivesdk" id="downloadBtn">My Resume</a>    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro card">
+      <h2>Career Objective</h2>
+      <p class="muted">Innovative initiator of computer science and engineering and an optimistic thinker of innovative projects.</p>
+      <div class="contact">
+        <div>Coimbatore</div>
+        <div>+91 90928 13131</div>
+        <div><a href="mailto:dharwin27@gmail.com">dharwin27@gmail.com</a></div>
+        <div class="links"><a href="https://github.com/dharwin-27" target="_blank">GitHub</a> • <a href="https://www.linkedin.com/in/dharwin-v/" target="_blank">LinkedIn</a></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <aside class="card sidebar">
+        <h3>Skills</h3>
+        <ul id="skills">
+          <li>Java</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>HTML &amp; CSS</li>
+          <li>Time Management</li>
+          <li>VS Code</li>
+          <li>Project Management</li>
+          <li>Teamwork</li>
+        </ul>
+
+        <h3>Trainings / Certifications</h3>
+        <ul class="small" id="certs">
+          <li>Azure AI Fundamentals – Microsoft (Aug 2025)</li>
+          <li>Edubridge Training for Application designer - Edubridge (Apr 2025)</li>
+          <li>Design Thinking Bootcamp Trainer – SNS College (Sep 2024)</li>
+          <li>Gen AI Workshop – Accent TechnoSoft (May 2024)</li>
+          <li>Figma UI/UX Design Bootcamp (Dec 2023)</li>
+        </ul>
+        <h3>Education</h3>
+        <ul class="small">
+          <li>B.E, Computer Science &amp; Engineering — SNS College Of Engineering (2022 – 2026). CGPA: 7.94/10</li>
+          <li>Senior Secondary (XII) — K.S.C.Govt.hr.sec.school (2022). Percentage: 69%</li>
+          <li>SSLC (X) — K.S.C.Govt.hr.sec.school (2020). Percentage: 76%</li>
+        </ul>
+      </aside>
+
+      <section class="card main">
+        <h3>Projects</h3>
+
+        <article class="project">
+          <h4>Smart Attendance System (Face Recognition &amp; Fingerprint Matching)</h4>
+          <p class="muted">(Jul 2025 – Present) Developed an automated attendance system integrating face recognition and fingerprint authentication to enhance accuracy and security.</p>
+        </article>
+
+        <article class="project">
+          <h4>Nutdish — Gen AI Food Platform</h4>
+          <p class="muted">(Jan 2025 – May 2025) A Gen AI Project that helps people identify healthy food options and order them through the platform. <a href="https://github.com/dharwin-27/NutDish" target="_blank">Repo</a></p>
+        </article>
+
+        <article class="project">
+          <h4>Law Translator &amp; Summarizer</h4>
+          <p class="muted">(Aug 2024 – Dec 2024) Built a system to translate legal documents into plain language and generate concise summaries for better understanding.</p>
+        </article>
+
+        <h3>Work Experience</h3>
+        <div class="exp">
+          <strong>Web Developer</strong> — VNET Technologies (Jun 2025 – Aug 2025)
+          <p class="muted">Worked on real-time project modules, developing responsive web applications, integrating APIs, and ensuring optimized performance.</p>
+
+          <strong>Web Developer</strong> — Speculation InfoTech (Dec 2024 – Jan 2025)
+          <p class="muted">Gained hands-on training in front-end web technologies including HTML, CSS, and JavaScript.</p>
+        </div>
+
+        
+      </section>
+    </section>
+
+    <section class="card footer-cta">
+      <h3>Want to download resume?</h3>
+      <p class="muted">You can get my resume here >>>>>></p>
+      <div class="buttons">
+        <a class="btn" href="https://drive.google.com/file/d/1Y8Q9jBWuk94SH13OIJW8E7r5LQjHr3cl/view?usp=drivesdk" id="downloadBtn">Download Resume (PDF)</a>
+        <a class="btn outline" href="https://github.com/dharwin-27" target="_blank">View GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sitefoot">
+    <small>Dharwin V — Innovative Initiator.</small>
+  </footer>
+  <div id="imageModal">
+    <span id="closeModal">&times;</span>
+    <img id="modalImg" src="" alt="Full Profile">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

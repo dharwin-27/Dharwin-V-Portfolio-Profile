@@ -1,0 +1,1 @@
+This is a simple optimistic portfolio layout generated from the user's resume. Replace the Resume download link and any content as needed.
